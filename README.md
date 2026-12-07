@@ -4,7 +4,7 @@ Group Name: Traffic & Weather Analytics Group
 
 Traffic & Weather Analytics Group
 
-Group Members: Pengcheng Wang, Yesset Darkhan
+Group Members: Pengcheng Wang, Yesset Darkhan, Mengzi Gao
 
 Question: How is rainfall related to daily reported crash counts?
 
