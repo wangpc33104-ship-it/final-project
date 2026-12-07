@@ -1,4 +1,4 @@
-Rainfall and Daily Traffic Crash Counts in Chicago
+**Rainfall and Daily Traffic Crash Counts in Chicago**
 
 Group Name: Traffic & Weather Analytics Group  
 Traffic & Weather Analytics Group
